@@ -221,10 +221,16 @@ body.dark .container {
   background-color: #cc7a00;
 }
 
+.table-wrapper {
+  overflow-x: auto;
+  width: 100%;
+}
+
 table {
   width: 100%;
   border-collapse: collapse;
   margin-top: 1rem;
+  min-width: 500px;
 }
 
 thead {
